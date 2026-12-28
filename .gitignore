@@ -1,0 +1,43 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+release_dist/
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# External Gomocup engines & large NNUE weights (download locally via tools/download_rapfi_helper.py)
+engines/
+
+# Local runtime state, personal configs, logs & saved records
+config.json
+connector.log
+*.log
+records/
+profiles/*.json
+
+# Archives & temporary downloads
+*.7z
+*.zip
+
+# IDE & OS metadata
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Explicitly track README showcase screenshots
+!docs/
+!docs/screenshots/
+!docs/screenshots/*.png
